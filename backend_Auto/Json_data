@@ -1,0 +1,6 @@
+json_data = {
+    'name': 'Learn Appium Auto',
+    'isbn': 'B978935110262012',
+    'aisle': '227',
+    'author': 'DSP'
+}
